@@ -104,6 +104,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 <img src="https://img.shields.io/badge/Qwen-7c3aed?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DeepSeek-0f4c81?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/vLLM-b45309?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FAISS-1f6feb?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Pinecone-14213D?style=for-the-badge"/>
@@ -116,6 +117,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 <td align="center">
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="28"/></a>
 <img src="https://img.shields.io/badge/OCR-00A1EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VLM-7c3aed?style=for-the-badge"/>
 </td>
 </tr>
 <tr>

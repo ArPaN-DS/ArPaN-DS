@@ -196,7 +196,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 
 `PyTorch` `SpeechBrain` `ECAPA-TDNN`
 `Silero VAD` `pyannote` `Librosa`
-`Django` `Flask` `Celery` `Redis`
+`Flask` `Celery` `Redis`
 
 </td>
 </tr>
@@ -213,7 +213,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 
 `PyTorch` `WavLM` `Wav2Vec2`
 `MediaPipe` `ViT` `OpenCV`
-`FastAPI` `Twilio` `Django Channels`
+`FastAPI` `Twilio`
 `WebSockets` `Docker`
 
 </td>
@@ -256,7 +256,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 
 `FastAPI` `WebSockets` `Gemini 2.5`
 `Gemini Live API` `Milvus` `Wav2Vec2`
-`Whisper` `Django` `asyncio`
+`Whisper` `asyncio`
 
 </td>
 </tr>
@@ -273,7 +273,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 
 `Qwen-32B-AWQ` `DeepSeek-R1-7B`
 `llama.cpp` `Milvus` `BGE-M3`
-`BGE-Reranker` `HNSW` `Django`
+`BGE-Reranker` `HNSW`
 
 </td>
 <td width="65%" valign="top">

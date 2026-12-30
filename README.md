@@ -74,7 +74,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 <tr>
 <td align="center"><b>Languages &<br/>Core Tools</b></td>
 <td align="center">
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,r,c,js,html,css,git,bash&theme=dark&perline=10" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,r,c,html,git,bash&theme=dark&perline=10" /></a>
 </td>
 </tr>
 <tr>
@@ -121,7 +121,7 @@ Published researcher at **ACL 2025** and **CLEF 2025**. Competed globally in mul
 <tr>
 <td align="center"><b>Backend,<br/>Cloud & MLOps</b></td>
 <td align="center">
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=django,fastapi,flask,docker,aws,redis,postgres,mysql,mongodb,linux&theme=dark&perline=10" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,flask,docker,aws,redis,postgres,mysql,mongodb,linux&theme=dark&perline=10" /></a>
 <br/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
 <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"/>
